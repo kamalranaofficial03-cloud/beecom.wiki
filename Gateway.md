@@ -1,8 +1,5 @@
-# Spring Security OAuth2, OpenID Connect (OIDC) and Spring Cloud Gateway
-
+# Gateway Configuration
 ## 1. Introduction
-
-This wiki explains how OAuth2 and OpenID Connect (OIDC) authentication work in the Spring Boot microservices project.
 
 The application uses the following components:
 
